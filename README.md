@@ -48,6 +48,8 @@ posts automatically.
 - `calculators.html` hub page links + describes all tools (internal-link equity, navigational "gravel calculator" intent)
 - Bing: `BingSiteAuth.xml` + `msvalidate.01` meta hooks, Bingbot/msnbot allowed in robots.txt
 - IndexNow live: key file `5388d65ed7ed42d5ac6bb2b63fd1abfb.txt`; run `node indexnow-submit.js` to push all URLs to Bing
+  (`node indexnow-submit.js --since <sha>` pushes only pages changed since `<sha>` plus pages deleted or redirected since
+  then, so Bing drops dead URLs: Bing Webmaster "Notify IndexNow of dead links")
 - Shared sitemap, canonical URLs, hreflang (en-ca/fr-ca), structured data and internal linking across all pages
 
 ## Setup
